@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clonernews - Hacker News Reader</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span>📰</span>
+            <h1>Clonernews</h1>
+        </div>
+        <nav>
+            <button class="nav-btn active" data-feed="top">Top Stories</button>
+            <button class="nav-btn" data-feed="new">New Stories</button>
+            <button class="nav-btn" data-feed="jobs">Jobs</button>
+            <button class="nav-btn" data-feed="ask">Ask HN</button>
+            <button class="nav-btn" data-feed="show">Show HN</button>
+        </nav>
+        <div id="live-indicator">
+            <div class="live-dot"></div>
+            <span class="live-text">Live</span>
+        </div>
+    </header>
+
+    <main>
+        <div id="posts-container"></div>
+        <div id="loading-indicator" class="hidden">
+            <div class="spinner"></div>
+            <p class="loading-text">Loading more stories...</p>
+        </div>
+        <div id="error-message" class="hidden"></div>
+        <div id="load-more-trigger"></div>
+    </main>
+
+    <div id="toast-notification" class="toast hidden"></div>
+
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
